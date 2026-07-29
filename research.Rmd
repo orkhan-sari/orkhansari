@@ -38,7 +38,7 @@ knitr::opts_chunk$set(echo = TRUE)
 * Sariyev, O., Loos, T. K., & Zeller, M. (2020). Women’s participation in decision-making and its implications for human capital investment. _European Review of Agricultural Economics_, 47(5), 1803-1825. [DOI](https://doi.org/10.1093/erae/jbaa008)
 
 
-## Teaching and supervision
+## Teaching
 
 ### Modules at UHOH
 
