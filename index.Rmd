@@ -5,8 +5,8 @@ description: |
 site: distill::distill_website
 ---
 
-```{r setup, echo=FALSE, fig.align='right', fig.width=4, fig.height=2}
-knitr::include_graphics(path="C:/Disk D/orkhansari/profile.jpg")
+```{r setup, echo=FALSE, fig.align='right', fig.width=1, fig.height=1}
+knitr::include_graphics(path="C:/Disk D/orkhansari/profile1.jpg")
 
 
 ```
