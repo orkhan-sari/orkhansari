@@ -5,7 +5,7 @@ description: |
 site: distill::distill_website
 ---
 
-```{r setup, echo=FALSE, fig.align='right', fig.width=1, fig.height=1}
+```{r setup, echo=FALSE, out.width="70%", fig.align="right"}
 knitr::include_graphics(path="C:/Disk D/orkhansari/profile1.jpg")
 
 
