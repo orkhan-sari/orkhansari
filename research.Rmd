@@ -13,7 +13,9 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Publications in peer-reviewed journals
 
-* Chan, N.A., Sariyev, O., & Zeller, M. (2026). Exploring the mediating role of productivity in the shock-happiness relationship in Myanmar. _Social Indicators Research_.[DOI](https://doi.org/10.1007/s11205-026-03848-2)
+* Duong, B.T., Sariyev, O. & Zeller, M. (2026). Enhancing poverty-targeting accuracy and stability with transparent tools: The case of ethnic minorities in Viet Nam. _Quality & Quantitiy_. [DOI](https://doi.org/10.1007/s11135-026-03295-8)
+
+* Chan, N.A., Sariyev, O., & Zeller, M. (2026). Exploring the mediating role of productivity in the shock-happiness relationship in Myanmar. _Social Indicators Research_. [DOI](https://doi.org/10.1007/s11205-026-03848-2)
 
 * Duong, B.T., Sariyev, O., & Zeller, M. (2026). Are poverty-targeting tools practicable? Insights from Khmer communities in Southern Vietnam. _Quality and Quantity_. [DOI](https://doi.org/10.1007/s11135-025-02541-9)
 
