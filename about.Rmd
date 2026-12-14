@@ -1,7 +1,7 @@
 ---
 title: "About me"
 description: |
-  Economist, researcher, teacher, and increasingly a data scientist.
+  Economist, data analyst, researcher and instructor. 
 ---
 
 ::: {.intro-wrap}
