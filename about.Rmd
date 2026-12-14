@@ -1,35 +1,60 @@
 ---
 title: "About me"
 description: |
-  More about me..
+  Economist, researcher, teacher, and increasingly a data scientist.
 ---
 
-```{r setup, echo=FALSE, fig.align='right', fig.width=4, fig.height=4}
-knitr::include_graphics(path="C:/Disk D/orkhansari/logo.jpg")
+::: {.intro-wrap}
+
+```{=html}
+<figure class="float-photo">
+  <img src="images/bhutan.jpg" alt="Orkhan at Paro Taktsang (Tiger's Nest), Bhutan">
+  <figcaption>Fieldwork break at Paro Taktsang (Tiger's Nest), Bhutan</figcaption>
+</figure>
 ```
-I am an Agricultural Economist with over 9 years of experience conducting quantitative research on tropical farming systems, agricultural production, and the socio-economic challenges facing farmers across Sub-Saharan Africa and Asia. At the University of Hohenheim, I have led and contributed to international research projects examining how farmers make production and investment decisions under conditions of market volatility, resource constraints, and climatic risk. My work has involved designing research methodologies, managing large observational datasets, developing statistical models, and translating complex quantitative findings into practical recommendations for farmers, researchers, policymakers, and international organizations. I have extensive experience working with real-world data from countries including Ethiopia, Malawi, Tanzania, Myanmar, Vietnam, and Bhutan, applying advanced analytical techniques to support evidence-based decision-making and policy evaluation. I am experienced in leading the full research and analytics lifecycle from study design and survey methodology to data collection, statistical modelling, stakeholder reporting, and scientific communication using Stata and R, while continuously expanding my expertise in AI-powered analytics and Python. Passionate about leveraging data, emerging AI technologies, and analytical innovation to solve complex challenges, generate actionable recommendations, and create measurable impact for governments, international organizations, and research institutions.
 
+My mission is to turn complex data into actionable, evidence-based decisions.
 
-I hold masters and doctoral degrees  from the [University of Hohenheim](https://www.uni-hohenheim.de/en) where I currently work as a PostDoc Research Associate at the [Department of Rural Development Theory and Policy](https://entwicklungspolitik.uni-hohenheim.de/startseite). During my doctoral years, I was part of a research project in Ethiopia. Moreover, I was able to secure some joint research funds for my research in Bhutan (see the picture?). Thus, my dissertation work was partly on Ethiopia and partly on Bhutan. I feel very lucky to have had the chance to visit and do research in these countries. 
+With over 9 years of experience in agricultural economics, I specialize in quantitative research and data analytics, focusing on rural and agricultural development. In my role at Universität Hohenheim, I lead data-intensive projects analyzing large-scale datasets. I apply and teach econometric modelling and causal inference to understand what drives outcomes and uncover critical insights that address socio-economic challenges in agricultural production and food security.
+
+I am passionate about using data and emerging AI technologies to solve complex problems and create measurable impact.
+
+:::
+
+## Background
+
+I hold master's and doctoral degrees from the [University of Hohenheim](https://www.uni-hohenheim.de/en), where I currently work as a postdoctoral research associate at the [Department of Rural Development Theory and Policy](https://entwicklungspolitik.uni-hohenheim.de/startseite). During my PhD I was part of a research project in Ethiopia, and I also secured joint research funding for work in Bhutan (that's me in the picture!). My dissertation therefore covers both countries, and I feel very lucky to have done research in them.
+
+## What I bring
+
+```{=html}
+<div class="cards two-col">
+  <div class="card">
+    <h4><i class="fa-solid fa-flask"></i>Research design</h4>
+    <p>Research methodologies, survey instruments and sampling strategies for multi-country studies, ensuring reliable data collection in diverse field contexts.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-gears"></i>Data &amp; modelling</h4>
+    <p>Collecting, cleaning, validating and analysing large datasets in Stata, R, or Python; econometric modelling, causal inference and impact evaluation; reproducible workflows and quality assurance.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-comments"></i>Communication</h4>
+    <p>Turning statistical findings into actionable recommendations through technical reports, policy briefs, dashboards and stakeholder presentations.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-people-group"></i>Collaboration &amp; mentoring</h4>
+    <p>Working with governments, NGOs and international research partners; mentoring graduate researchers in quantitative analysis and statistical programming.</p>
+  </div>
+</div>
+```
+
+## Teaching
 
 I currently contribute to the following modules at the University of Hohenheim:
 
-  * **Quantitative Methods in Economics**
-  * **Poverty and Development Strategies**
-  * **Monitoring and Evaluation of Rural Development Projects**
-  * **Rural Development Policies and Institutions**
-  
-My responsibilities have been:
+* **Quantitative Methods in Economics**
+* **Poverty and Development Strategies**
+* **Monitoring and Evaluation of Rural Development Projects**
+* **Rural Development Policies and Institutions**
 
-  * Lead quantitative research and data analytics activities for rural and agricultural development economics projects, transforming complex datasets into evidence-based insights.
-  * Designed research methodologies, survey instruments, and sampling strategies for multi-country studies, ensuring rigorous and reliable data collection across diverse field contexts.
-  * Collect, clean, validate, and analyse large-scale datasets using Stata and R, maintaining high standards of data quality, consistency, and reproducibility.
-  * Applied econometric modeling, regression analysis, and other causal inference and impact evaluation techniques to identify trends, patterns, and key drivers supporting strategic decision-making.
-  * Interpreted analytical results and translate complex statistical findings into actionable recommendations through technical reports, policy briefs, dashboards, and stakeholder presentations.
-  * Collaborated with multidisciplinary teams, government institutions, NGOs, and international research partners to deliver data-driven solutions and measurable project outcomes.
-  * Developed reproducible analytical workflows, documentation, and quality assurance processes to improve efficiency, transparency, and research integrity.
-  * Mentored graduate researchers on quantitative analysis, statistical programming, research methodology, and best practices in data analysis.
-    
-To learn more about my education, research, publications, etc, I invite you to check out my [CV](https://bwsyncandshare.kit.edu/s/68DwjjzPN7rNH4p).
-
-
+To learn more about my education, research and publications, take a look at my [CV](https://bwsyncandshare.kit.edu/s/68DwjjzPN7rNH4p).

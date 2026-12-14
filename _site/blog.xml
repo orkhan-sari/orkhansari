@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Orkhan Sariyev</title>
+    <link>https://orkhansari.netlify.app</link>
+    <atom:link href="https://orkhansari.netlify.app/blog.xml" rel="self" type="application/rss+xml"/>
+    <description>Economist &amp; data scientist: causal inference, impact evaluation, and turning survey data into decisions.
+</description>
+    <generator>Distill</generator>
+    <lastBuildDate>Thu, 06 Jun 2024 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How much control do we really need?</title>
+      <dc:creator>Orkhan Sariyev</dc:creator>
+      <link>https://orkhansari.netlify.app/posts/2024-06-06-how-much-control-do-we-really-need</link>
+      <description>What are bad controls?</description>
+      <guid>https://orkhansari.netlify.app/posts/2024-06-06-how-much-control-do-we-really-need</guid>
+      <pubDate>Thu, 06 Jun 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://orkhansari.netlify.app/posts/2024-06-06-how-much-control-do-we-really-need/dag-preview.png" medium="image" type="image/png" width="990" height="637"/>
+    </item>
+    <item>
+      <title>Building a {distil} website</title>
+      <dc:creator>Orkhan Sariyev</dc:creator>
+      <link>https://orkhansari.netlify.app/posts/2023-08-10-building-distil</link>
+      <description>How did I build this website?</description>
+      <guid>https://orkhansari.netlify.app/posts/2023-08-10-building-distil</guid>
+      <pubDate>Wed, 09 Aug 2023 00:00:00 +0000</pubDate>
+      <media:content url="https://orkhansari.netlify.app/posts/2023-08-10-building-distil/preview_post1.jpg" medium="image" type="image/jpeg"/>
+    </item>
+  </channel>
+</rss>

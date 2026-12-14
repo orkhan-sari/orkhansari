@@ -1,16 +1,60 @@
 ---
-title: "Welcome!!!"
+title: "Orkhan Sariyev"
 description: |
-  
+  Economist & Data Analyst: turning data into decisions
 site: distill::distill_website
+preview: images/profile.jpg
 ---
 
-```{r setup, echo=FALSE, out.width="70%", fig.align="right"}
-knitr::include_graphics(path="C:/Disk D/orkhansari/profile1.jpg")
+```{=html}
+<style>
+  /* Home page only: hide Distill's default title block, the hero replaces it */
+  d-title, d-byline { display: none; }
+</style>
 
-
+<div class="hero l-body-outset">
+  <img class="hero-photo" src="images/profile.jpg" alt="Portrait of Orkhan Sariyev">
+  <div class="hero-text">
+    <h1>Orkhan Sariyev</h1>
+    <p class="tagline">Economist &amp; Data Analyst: turning data into decisions.</p>
+    <p class="intro">I have spent 9+ years turning complex household and farm data from Africa and Asia into evidence that policymakers and organisations can act on.</p>
+    <div class="hero-buttons">
+      <a class="btn primary" href="https://bwsyncandshare.kit.edu/s/68DwjjzPN7rNH4p" target="_blank"><i class="fa-solid fa-file-lines"></i> CV</a>
+      <a class="btn" href="https://www.linkedin.com/in/orkhansariyev/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a class="btn" href="https://github.com/orkhan-sari" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a class="btn" href="mailto:o.sariyev@uni-hohenheim.de"><i class="fa-solid fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</div>
 ```
 
-## About me
+## What I do
 
-Welcome to my website! I am a senior agricultural economist with 9+ years of experience delivering quantitative research, statistical analysis, and evidence-based consulting across international development, agricultural economics, and socio-economic projects. I specialize in transforming complex data into meaningful insights by combining econometric analysis, impact evaluation, causal inference, and rigorous research methodologies to support informed decision-making. Experienced in leading the full research and analytics lifecycle from study design and survey methodology to data collection, statistical modelling, stakeholder reporting, and scientific communication using Stata, R, and Python. Skilled in translating complex findings into actionable insights for technical and non-technical stakeholders using PowerPoint and LaTeX presentations, and Power BI dashboards.
+```{=html}
+<div class="cards">
+  <div class="card">
+    <h4><i class="fa-solid fa-diagram-project"></i>Causal inference</h4>
+    <p>Impact evaluation, matching, panel and quasi-experimental methods to separate real effects from noise.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-database"></i>Data, end to end</h4>
+    <p>Study and survey design, data collection, cleaning, validation and reproducible analysis pipelines.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-chart-line"></i>Insight &amp; communication</h4>
+    <p>Dashboards, reports and presentations that make the results clear to technical and non-technical audiences.</p>
+  </div>
+</div>
+
+<div class="chips">
+  <span class="chip">Python</span>
+  <span class="chip">R</span>
+  <span class="chip">Stata</span>
+  <span class="chip">SQL</span>
+  <span class="chip">Power BI</span>
+  <span class="chip">LaTeX</span>
+  <span class="chip">Statistical analyses</span>
+</div>
+```
+
+Curious about the details? Read [more about me](about.html), browse my [research and teaching](research.html), or take a look at the [blog](blog.html).

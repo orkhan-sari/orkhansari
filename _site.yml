@@ -1,27 +1,23 @@
 name: "website"
 title: "Orkhan Sariyev"
 description: |
-   
+  Economist & data scientist: causal inference, impact evaluation, and turning survey data into decisions.
+base_url: https://orkhansari.netlify.app
 output_dir: "_site"
 navbar:
- logo:
-  image: education.png
  search: false
- title: "Home"
  right:
-    - text: "Dr. Orkhan Sariyev"
+    - text: "Home"
       href: index.html
-    - text: "About me"
+    - text: "About"
       href: about.html
     - text: "Research & Teaching"
       href: research.html
     - text: "Blog"
       href: blog.html
-    - icon: fa-linkedin fa-lg
+    - icon: fab fa-linkedin fa-lg
       href: https://www.linkedin.com/in/orkhansariyev/
-    - icon: fa-twitter fa-lg
-      href: https://twitter.com/orkhansariyev
-    - icon: fa-github fa-lg
+    - icon: fab fa-github fa-lg
       href: https://github.com/orkhan-sari
 output: distill::distill_article
 theme: "theme.css"

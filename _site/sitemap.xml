@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" version="1.0">
+  <url>
+    <loc>https://orkhansari.netlify.app/about.html</loc>
+    <lastmod>2026-12-14T12:54:13+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://orkhansari.netlify.app/blog.html</loc>
+    <lastmod>2024-04-23T12:35:31+02:00</lastmod>
+  </url>
+  <url>
+    <loc>https://orkhansari.netlify.app/</loc>
+    <lastmod>2026-12-14T12:51:09+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://orkhansari.netlify.app/research.html</loc>
+    <lastmod>2026-12-14T12:40:43+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://orkhansari.netlify.app/posts/2024-06-06-how-much-control-do-we-really-need/</loc>
+    <lastmod>2026-12-14T13:07:24+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://orkhansari.netlify.app/posts/2023-08-10-building-distil/</loc>
+    <lastmod>2026-12-14T13:07:47+01:00</lastmod>
+  </url>
+</urlset>

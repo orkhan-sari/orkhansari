@@ -24,6 +24,6 @@ My subsequent step involved exploring various [example websites](https://pkgs.rs
 
 I soon realized I had forgotten to add my email to the website. I wanted to have it on the main page as a footer, and realized [Open Source Football](https://github.com/nflverse/open-source-football) had a footer too! Checking their `GitHub`, I realized they had a _footer.html file which must be what I need. Again, with some googling I found out about [rstudio4edu](https://rstudio4edu.github.io/rstudio4edu-book/) which has a lot of information on markdown, distill, and bookdown. Next step was to make the footer look nice! I searched for HTML email tag and envelope icon, and added them into the html (actually a text) file; and boom! Very easy!   
 
-I am still constructing my website, thus this blog will be updated constantly. 
+The site has kept evolving since this post. If you like the current look, the whole design lives in a single `theme.css` file in the site's folder, so feel free to borrow from it. 
 
 

@@ -91,27 +91,27 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--radix_placeholder_meta_tags-->
   <title>Orkhan Sariyev: About me</title>
 
-  <meta property="description" itemprop="description" content="More about me.."/>
+  <meta property="description" itemprop="description" content="Economist, researcher, teacher, and increasingly a data scientist."/>
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
   <meta property="og:title" content="Orkhan Sariyev: About me"/>
   <meta property="og:type" content="article"/>
-  <meta property="og:description" content="More about me.."/>
+  <meta property="og:description" content="Economist, researcher, teacher, and increasingly a data scientist."/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Orkhan Sariyev"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
   <meta property="twitter:title" content="Orkhan Sariyev: About me"/>
-  <meta property="twitter:description" content="More about me.."/>
+  <meta property="twitter:description" content="Economist, researcher, teacher, and increasingly a data scientist."/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","description"]}},"value":[{"type":"character","attributes":{},"value":["About me"]},{"type":"character","attributes":{},"value":["More about me.."]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","description"]}},"value":[{"type":"character","attributes":{},"value":["About me"]},{"type":"character","attributes":{},"value":["Economist, researcher, teacher, and increasingly a data scientist."]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -1918,39 +1918,41 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below                      */
   </style>
-  <style type="text/css">
-  /* base variables */
+  <style type="text/css">/* ============================================================
+     Orkhan Sariyev: custom Distill theme
+     Fonts: Inter (headings / UI) + Source Serif 4 (body text)
+     Accent: #CA225E (raspberry)   Ink: #090b23 (navy)
+     ============================================================ */
 
-  /* Edit the CSS properties in this file to create a custom
-     Distill theme. Only edit values in the right column
-     for each row; values shown are the CSS defaults.
-     To return any property to the default,
-     you may set its value to: unset
-     All rows must end with a semi-colon.                      */
-
-  /* Optional: embed custom fonts here with `@import`          */
-  /* This must remain at the top of this file.                 */
-
-
+  /* Fonts must stay at the very top of this file */
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400&display=swap');
 
   html {
     /*-- Main font sizes --*/
-    --title-size:      26px;
-    --body-size:       1.06rem;
+    --title-size:      2.4rem;
+    --body-size:       1.08rem;
     --code-size:       14px;
     --aside-size:      12px;
     --fig-cap-size:    13px;
     /*-- Main font colors --*/
-    --title-color:     #blue;
-    --header-color:    rgba(0, 0, 0, 0.8);
-    --body-color:      rgba(0, 0, 0, 0.8);
+    --title-color:     #090b23;
+    --header-color:    #090b23;
+    --body-color:      #2b2d3a;
     --aside-color:     rgba(0, 0, 0, 0.6);
     --fig-cap-color:   rgba(0, 0, 0, 0.6);
-    /*-- Specify custom fonts ~~~ must be imported above   --*/
-    --heading-font:    sans-serif;
-    --mono-font:       monospace;
-    --body-font:       sans-serif;
-    --navbar-font:     sans-serif;  /* websites + blogs only */
+    /*-- Fonts --*/
+    --heading-font:    'Inter', system-ui, sans-serif;
+    --mono-font:       'JetBrains Mono', monospace;
+    --body-font:       'Source Serif 4', Georgia, serif;
+    --navbar-font:     'Inter', system-ui, sans-serif;
+
+    /*-- Site palette (used by the custom rules below) --*/
+    --accent:          #CA225E;
+    --accent-dark:     #a3184a;
+    --accent-soft:     #fbe9ef;
+    --ink:             #090b23;
+    --muted:           #6b6e7e;
+    --line:            #e7e7ee;
   }
 
   /*-- ARTICLE METADATA --*/
@@ -1963,7 +1965,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
   /*-- ARTICLE TABLE OF CONTENTS --*/
   .d-contents {
-    --heading-size:    18px;
+    --heading-size:    16px;
     --contents-size:   13px;
   }
 
@@ -1976,45 +1978,251 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   /*-- WEBSITE HEADER + FOOTER --*/
-  /* These properties only apply to Distill sites and blogs  */
-
   .distill-site-header {
-    --title-size:       18px;
-    --text-color:       rgba(255, 255, 255, 0.8);
-    --text-size:        18px;
-    --hover-color:      blue;
+    --title-size:       19px;
+    --text-color:       rgba(255, 255, 255, 0.85);
+    --text-size:        15px;
+    --hover-color:      #ff7aa8;   /* readable on navy */
     --bkgd-color:       #090b23;
   }
 
   .distill-site-footer {
     --text-color:       rgba(255, 255, 255, 0.8);
-    --text-size:        18px;
-    --hover-color:      blue;
+    --text-size:        15px;
+    --hover-color:      #ff7aa8;
     --bkgd-color:       #090b23;
   }
 
-  /*-- Additional custom styles --*/
-  /* Add any additional CSS rules below                      */
-  d-article p {
-  text-align: justify;
+  .distill-site-header .title { font-weight: 700; letter-spacing: 0.01em; }
+  .distill-site-header .title,
+  .distill-site-header .title a { color: #fff !important; }
+
+  /* ============================================================
+     General typography
+     ============================================================ */
+
+  d-article p,
+  d-article li {
+    text-align: left;            /* no more justified gaps */
+    line-height: 1.7;
   }
 
-  d-article ul {
-    list-style: none; /* Remove default bullets */
+  d-title h1 { font-weight: 700; letter-spacing: -0.01em; }
+
+  d-article h2 {
+    font-weight: 700;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-top: 2.2rem;
+  }
+  d-article h2::after {            /* short accent bar under section titles */
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin-top: 0.5rem;
+    background: var(--accent);
+    border-radius: 2px;
+  }
+  d-article h3 { font-weight: 600; margin-top: 1.6rem; }
+
+  /* Links */
+  d-article a {
+    color: var(--accent);
+    border-bottom: 1px solid rgba(202, 34, 94, 0.3);
+    text-decoration: none;
+    transition: color .15s, border-color .15s;
+  }
+  d-article a:hover {
+    color: var(--accent-dark);
+    border-bottom-color: var(--accent-dark);
   }
 
+  /* Coloured bullets */
+  d-article ul { list-style: none; padding-left: 1.4em; }
   d-article ul li::before {
-    content: "\2022";  /* Add content: \2022 is the CSS Code/unicode for a bullet */
-    color: #CA225E; /* Change the color */
-    font-weight: normal; /* If you want it to be bold */
-    display: inline-block; /* Needed to add space between the bullet and the text */
-    width: 1.5em; /* Also needed for space (tweak if needed) */
-    margin-left: -1.5em; /* Also needed for space (tweak if needed) */
+    content: "\2022";
+    color: var(--accent);
+    font-weight: 700;
+    display: inline-block;
+    width: 1.2em;
+    margin-left: -1.2em;
+  }
+  d-article ul > li > p { display: inline; }
+
+  /* ============================================================
+     Home page hero
+     ============================================================ */
+
+  .hero {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    margin: 2.5rem 0 1rem;
+  }
+  .hero-photo {
+    flex: 0 0 210px;
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    box-shadow: 0 0 0 6px #fff, 0 0 0 8px var(--accent-soft), 0 12px 30px rgba(9, 11, 35, 0.15);
+  }
+  .hero-text h1 {
+    font-family: var(--heading-font);
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--ink);
+    margin: 0 0 0.6rem;
+  }
+  .hero-text .tagline {
+    font-family: var(--heading-font);
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--accent);
+    line-height: 1.45;
+    margin: 0 0 1rem;
+  }
+  .hero-text .intro { margin: 0 0 1.3rem; }
+
+  .hero-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+  d-article a.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    font-family: var(--heading-font);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55em 1.1em;
+    border-radius: 999px;
+    border: 1.5px solid var(--ink);
+    color: var(--ink);
+    background: #fff;
+    transition: all .15s;
+  }
+  d-article a.btn:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+  d-article a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  d-article a.btn.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+  /* Skill chips */
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.4rem 0 1rem; }
+  .chip {
+    font-family: var(--heading-font);
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.3em 0.85em;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent-dark);
   }
 
-  d-article ul > li > p {
-    display: inline; /* to have content show up next to bullet */
-    line-height: 1.6em;
+  /* "What I do" cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 0.5rem;
+  }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+    background: #fff;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .card:hover { box-shadow: 0 10px 24px rgba(9, 11, 35, 0.08); transform: translateY(-2px); }
+  .card h4 {
+    font-family: var(--heading-font);
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 0.4rem;
+    color: var(--ink);
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1.3;
+  }
+  .card p { font-size: 0.95rem; margin: 0; line-height: 1.55; }
+  .card i { color: var(--accent); margin-right: 0.35em; }
+
+  /* ============================================================
+     About page
+     ============================================================ */
+
+  figure.float-photo {
+    float: right;
+    width: 300px;
+    margin: 0.3rem 0 1rem 1.8rem;
+  }
+  figure.float-photo img { width: 100%; border-radius: 12px; display: block; }
+  figure.float-photo figcaption {
+    font-family: var(--heading-font);
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+    text-align: center;
+  }
+  .intro-wrap { display: block; }          /* lets the photo float inside Distill's grid */
+  .intro-wrap::after { content: ""; display: block; clear: both; }
+  .intro-wrap p:first-of-type { margin-top: 0; }
+  .cards.two-col { grid-template-columns: repeat(2, 1fr); }
+
+  /* ============================================================
+     Research page: publication list
+     ============================================================ */
+
+  .pub {
+    padding: 0.9rem 0 0.9rem 1rem;
+    border-left: 3px solid var(--line);
+    margin: 0 0 0.9rem;
+    transition: border-color .15s;
+  }
+  .pub:hover { border-left-color: var(--accent); }
+  .pub p { margin: 0; line-height: 1.55; }
+  .pub .pub-title {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 1rem;
+  }
+  .pub .pub-authors { font-size: 0.95rem; color: var(--muted); }
+  .pub .pub-journal { font-size: 0.95rem; }
+
+  d-article a.doi {
+    display: inline-block;
+    font-family: var(--heading-font);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.15em 0.7em;
+    margin-left: 0.4em;
+    border-radius: 999px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    vertical-align: 1px;
+  }
+  d-article a.doi:hover { background: var(--accent); color: #fff; }
+
+  /* ============================================================
+     Footer
+     ============================================================ */
+
+  .distill-site-footer { font-family: var(--heading-font); }
+  .distill-site-footer .footer-links a { margin: 0 0.6rem; display: inline-block; }
+
+  /* ============================================================
+     Mobile
+     ============================================================ */
+
+  @media (max-width: 700px) {
+    .hero { flex-direction: column; text-align: center; gap: 1.4rem; }
+    .hero-photo { flex-basis: 170px; width: 170px; height: 170px; }
+    .hero-text h1 { font-size: 2rem; }
+    .hero-buttons, .chips { justify-content: center; }
+    figure.float-photo { float: none; width: 100%; margin: 0 0 1rem; }
+    .cards.two-col { grid-template-columns: 1fr; }
   }</style>
   <style type="text/css">
   /* base style */
@@ -2191,7 +2399,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"About me","description":"More about me..","authors":[]}
+{"title":"About me","description":"Economist, researcher, teacher, and increasingly a data scientist.","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2199,24 +2407,21 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo">
-<img src="education.png" alt="Logo"/>
-</a>
-<a href="index.html" class="title">Home</a>
+<a href="index.html" class="title">Orkhan Sariyev</a>
 </div>
 <div class="nav-right">
-<a href="index.html">Dr. Orkhan Sariyev</a>
-<a href="about.html">About me</a>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
 <a href="research.html">Research &amp; Teaching</a>
 <a href="blog.html">Blog</a>
 <a href="https://www.linkedin.com/in/orkhansariyev/">
-<i class="fa fa-linkedin fa-lg" aria-hidden="true"></i>
+<i class="fab fa-linkedin fa-lg" aria-hidden="true"></i>
 </a>
-<a href="https://twitter.com/orkhansariyev">
-<i class="fa fa-twitter fa-lg" aria-hidden="true"></i>
+<a href="https://x.com/orkhansariyev">
+<i class="fab fa-x-twitter fa-lg" aria-hidden="true"></i>
 </a>
 <a href="https://github.com/orkhan-sari">
-<i class="fa fa-github fa-lg" aria-hidden="true"></i>
+<i class="fab fa-github fa-lg" aria-hidden="true"></i>
 </a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>
@@ -2231,16 +2436,42 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
-<p><p>More about me..</p></p>
+<p><p>Economist, researcher, teacher, and increasingly a data scientist.</p></p>
 </div>
 
 
 <div class="d-article">
-<div class="layout-chunk" data-layout="l-body">
-<p><img src="logo.jpg" style="display: block; margin: auto 0 auto auto;" /></p>
+<div class="intro-wrap">
+<figure class="float-photo">
+  <img src="images/bhutan.jpg" alt="Orkhan at Paro Taktsang (Tiger's Nest), Bhutan">
+  <figcaption>Fieldwork break at Paro Taktsang (Tiger's Nest), Bhutan</figcaption>
+</figure>
+<p>My mission is to turn complex data into actionable, evidence-based decisions.</p>
+<p>With over 9 years of experience in agricultural economics, I specialize in quantitative research and data analytics, focusing on rural and agricultural development. In my role at Universität Hohenheim, I lead data-intensive projects analyzing large-scale datasets. I apply and teach econometric modelling and causal inference to understand what drives outcomes and uncover critical insights that address socio-economic challenges in agricultural production and food security.</p>
+<p>I am passionate about using data and emerging AI technologies to solve complex problems and create measurable impact.</p>
 </div>
-<p>I am an Agricultural Economist with over 9 years of experience conducting quantitative research on tropical farming systems, agricultural production, and the socio-economic challenges facing farmers across Sub-Saharan Africa and Asia. At the University of Hohenheim, I have led and contributed to international research projects examining how farmers make production and investment decisions under conditions of market volatility, resource constraints, and climatic risk. My work has involved designing research methodologies, managing large observational datasets, developing statistical models, and translating complex quantitative findings into practical recommendations for farmers, researchers, policymakers, and international organizations. I have extensive experience working with real-world data from countries including Ethiopia, Malawi, Tanzania, Myanmar, Vietnam, and Bhutan, applying advanced analytical techniques to support evidence-based decision-making and policy evaluation. I am experienced in leading the full research and analytics lifecycle from study design and survey methodology to data collection, statistical modelling, stakeholder reporting, and scientific communication using Stata and R, while continuously expanding my expertise in AI-powered analytics and Python. Passionate about leveraging data, emerging AI technologies, and analytical innovation to solve complex challenges, generate actionable recommendations, and create measurable impact for governments, international organizations, and research institutions.</p>
-<p>I hold masters and doctoral degrees from the <a href="https://www.uni-hohenheim.de/en">University of Hohenheim</a> where I currently work as a PostDoc Research Associate at the <a href="https://entwicklungspolitik.uni-hohenheim.de/startseite">Department of Rural Development Theory and Policy</a>. During my doctoral years, I was part of a research project in Ethiopia. Moreover, I was able to secure some joint research funds for my research in Bhutan (see the picture?). Thus, my dissertation work was partly on Ethiopia and partly on Bhutan. I feel very lucky to have had the chance to visit and do research in these countries.</p>
+<h2 id="background">Background</h2>
+<p>I hold master’s and doctoral degrees from the <a href="https://www.uni-hohenheim.de/en">University of Hohenheim</a>, where I currently work as a postdoctoral research associate at the <a href="https://entwicklungspolitik.uni-hohenheim.de/startseite">Department of Rural Development Theory and Policy</a>. During my PhD I was part of a research project in Ethiopia, and I also secured joint research funding for work in Bhutan (that’s me in the picture!). My dissertation therefore covers both countries, and I feel very lucky to have done research in them.</p>
+<h2 id="what-i-bring">What I bring</h2>
+<div class="cards two-col">
+  <div class="card">
+    <h4><i class="fa-solid fa-flask"></i>Research design</h4>
+    <p>Research methodologies, survey instruments and sampling strategies for multi-country studies, ensuring reliable data collection in diverse field contexts.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-gears"></i>Data &amp; modelling</h4>
+    <p>Collecting, cleaning, validating and analysing large datasets in Stata, R, or Python; econometric modelling, causal inference and impact evaluation; reproducible workflows and quality assurance.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-comments"></i>Communication</h4>
+    <p>Turning statistical findings into actionable recommendations through technical reports, policy briefs, dashboards and stakeholder presentations.</p>
+  </div>
+  <div class="card">
+    <h4><i class="fa-solid fa-people-group"></i>Collaboration &amp; mentoring</h4>
+    <p>Working with governments, NGOs and international research partners; mentoring graduate researchers in quantitative analysis and statistical programming.</p>
+  </div>
+</div>
+<h2 id="teaching">Teaching</h2>
 <p>I currently contribute to the following modules at the University of Hohenheim:</p>
 <ul>
 <li><strong>Quantitative Methods in Economics</strong></li>
@@ -2248,18 +2479,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <li><strong>Monitoring and Evaluation of Rural Development Projects</strong></li>
 <li><strong>Rural Development Policies and Institutions</strong></li>
 </ul>
-<p>My responsibilities have been:</p>
-<ul>
-<li>Lead quantitative research and data analytics activities for rural and agricultural development economics projects, transforming complex datasets into evidence-based insights.</li>
-<li>Designed research methodologies, survey instruments, and sampling strategies for multi-country studies, ensuring rigorous and reliable data collection across diverse field contexts.</li>
-<li>Collect, clean, validate, and analyse large-scale datasets using Stata and R, maintaining high standards of data quality, consistency, and reproducibility.</li>
-<li>Applied econometric modeling, regression analysis, and other causal inference and impact evaluation techniques to identify trends, patterns, and key drivers supporting strategic decision-making.</li>
-<li>Interpreted analytical results and translate complex statistical findings into actionable recommendations through technical reports, policy briefs, dashboards, and stakeholder presentations.</li>
-<li>Collaborated with multidisciplinary teams, government institutions, NGOs, and international research partners to deliver data-driven solutions and measurable project outcomes.</li>
-<li>Developed reproducible analytical workflows, documentation, and quality assurance processes to improve efficiency, transparency, and research integrity.</li>
-<li>Mentored graduate researchers on quantitative analysis, statistical programming, research methodology, and best practices in data analysis.</li>
-</ul>
-<p>To learn more about my education, research, publications, etc, I invite you to check out my <a href="https://bwsyncandshare.kit.edu/s/68DwjjzPN7rNH4p">CV</a>.</p>
+<p>To learn more about my education, research and publications, take a look at my <a href="https://bwsyncandshare.kit.edu/s/68DwjjzPN7rNH4p">CV</a>.</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
@@ -2276,8 +2496,12 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_appendices-->
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
-<p><i class="fa fa-envelope"></i>
-<a href = "mailto: o.sariyev@uni-hohenhem.de">Send Email</a></p>
+<div class="footer-links">
+  <a href="mailto:o.sariyev@uni-hohenheim.de"><i class="fa-solid fa-envelope"></i> o.sariyev@uni-hohenheim.de</a>
+  <a href="https://www.linkedin.com/in/orkhansariyev/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+  <a href="https://github.com/orkhan-sari"><i class="fa-brands fa-github"></i> GitHub</a>
+</div>
+<p style="font-size: 13px; opacity: 0.6; margin-top: 0.6rem;">© Orkhan Sariyev · Built with R &amp; {distill}</p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->
 
